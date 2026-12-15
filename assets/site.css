@@ -83,7 +83,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .callout .btn{background:#f3efe3;color:var(--teal-d)}
 .tiny{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.7}
 
-.sec{padding:42px 0}
+.sec{padding-block:42px}
 .sec-tint{background:var(--paper-2);border-block:1px solid var(--line)}
 .sec-head{max-width:54ch;margin-bottom:22px}
 .sec-head h2{font-size:clamp(22px,5.8vw,32px);line-height:1.45}
@@ -184,7 +184,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .nav{display:flex}
   .hdr .hdr-cta{display:inline-flex;margin-inline-start:6px}
   .burger{display:none}
-  .sec{padding:60px 0}
+  .sec{padding-block:60px}
   .flow{grid-template-columns:repeat(4,1fr)}
   .cases{grid-template-columns:repeat(3,1fr)}
   .quote{grid-template-columns:1.3fr .7fr;gap:26px}
