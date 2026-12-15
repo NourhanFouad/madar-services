@@ -44,7 +44,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .nav a{padding:8px 11px;border-radius:8px;color:var(--ink-2)}
 .nav a:hover,.nav a:focus-visible,.nav a.on{background:var(--teal-soft);color:var(--teal-d)}
 .nav a.on{font-weight:700}
-.hdr-cta{display:none}
+.hdr .hdr-cta{display:none}
 .burger{margin-inline-start:auto;width:42px;height:42px;border:1px solid var(--line-2);background:var(--card);border-radius:10px;display:grid;place-content:center;gap:4px;cursor:pointer}
 .burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
@@ -182,7 +182,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (min-width:900px){
   .hero{grid-template-columns:1.25fr .75fr;align-items:start;gap:46px;padding-top:52px;padding-bottom:46px}
   .nav{display:flex}
-  .hdr-cta{display:inline-flex;margin-inline-start:6px}
+  .hdr .hdr-cta{display:inline-flex;margin-inline-start:6px}
   .burger{display:none}
   .sec{padding:60px 0}
   .flow{grid-template-columns:repeat(4,1fr)}
