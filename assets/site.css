@@ -194,3 +194,5 @@ ul,ol{margin:0;padding:0;list-style:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 @media (min-width:700px){.team{grid-template-columns:repeat(3,1fr)}.team li{border-radius:10px}.team span{margin-inline-start:0;display:block;text-align:start}}
+.metrics{grid-template-columns:1fr}
+@media (min-width:560px){.metrics{grid-template-columns:repeat(3,1fr)}}
